@@ -58,9 +58,10 @@ Tras comparar los diferentes modelos:
 
 ---
 
-## 🚀 Cómo Ejecutar el Proyecto
+📌 Conclusión Final
 
-1. Clonar el repositorio:
-   ```bash
-   git clone https://github.com/usuario/nombre-del-repo.git
-   cd nombre-del-repo
+Este análisis demuestra que la predicción de churn es una herramienta clave para el sector de telecomunicaciones, ya que permite anticiparse a la evasión y diseñar estrategias proactivas de retención.
+La correcta aplicación de modelos de Machine Learning, junto con la interpretación de factores de riesgo, contribuye a una gestión más eficiente de clientes y reducción de cancelaciones.
+
+✍️ Autor: Maikelis Salazar
+📅 Fecha: 2025
